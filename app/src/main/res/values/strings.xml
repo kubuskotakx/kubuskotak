@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AlphaLens</string>
+    <string name="mode_camera">Camera</string>
+    <string name="mode_studio">Studio</string>
+    <string name="tone_ori">ORI</string>
+    <string name="tone_grade">GRADE</string>
+    <string name="import_lut">Import LUT / XMP</string>
+    <string name="export_high_res">Export High-Res</string>
+    <string name="camera_permission_title">Camera Access Required</string>
+    <string name="camera_permission_desc">Allow camera access to preview real-time 3D LUTs and optical lens zoom, or open Studio Mode to grade photos from your gallery.</string>
+    <string name="grant_camera">Enable Camera</string>
+    <string name="open_studio_photo">Open Photo in Studio</string>
+</resources>
